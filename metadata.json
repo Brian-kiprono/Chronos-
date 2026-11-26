@@ -1,0 +1,6 @@
+{
+  "name": "CHRONOS",
+  "description": "An interactive 3D historical time-travel museum exploring human civilization across ten distinct eras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
